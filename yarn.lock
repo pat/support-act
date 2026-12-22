@@ -2135,10 +2135,10 @@ webpack-dev-middleware@^8.8.0:
   optionalDependencies:
     ws "^8.18.3"
 
-webpack-dev-server@^6.4.0:
-  version "6.4.0"
-  resolved "https://registry.yarnpkg.com/webpack-dev-server/-/webpack-dev-server-6.4.0.tgz#72444e8bbb285a08506a9e8f596b33da98f9f552"
-  integrity sha512-UEaFXSrSUEhWuAxYGTKOQmnuKaZzqP1VHGd7ke7gO2XRdu6CVcl1CxWyGom/E70GCwtNuEOtPkMaAjiTx9wRnw==
+webpack-dev-server@^6.4.1:
+  version "6.4.1"
+  resolved "https://registry.yarnpkg.com/webpack-dev-server/-/webpack-dev-server-6.4.1.tgz#787e0ed794e1f29dfa7b499e234292850f7cfd42"
+  integrity sha512-cycVsA9I8ngkyA53HP3kM9oHnOP6XCxkiiNHNI59IMqfrHjM8Y6FC+8n74fXAeC4uErs5+aZetho7Ii+6MBYvQ==
   dependencies:
     "@types/connect-history-api-fallback" "^1.5.4"
     "@types/express" "^5.0.6"
